@@ -1,0 +1,22 @@
+{
+  "name": "sravanplaywrightautomatio",
+  "version": "1.0.0",
+  "description": "new repo automation",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sravanGaddam9/SravanPlaywrightAutomatio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sravanGaddam9/SravanPlaywrightAutomatio/issues"
+  },
+  "homepage": "https://github.com/sravanGaddam9/SravanPlaywrightAutomatio#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0-alpha-2026-12-06",
+    "@types/node": "^26.6.11"
+  }
+}
