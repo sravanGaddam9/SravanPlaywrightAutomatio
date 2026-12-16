@@ -11,8 +11,14 @@ export default defineConfig({
   retries: process.env.CI ? 2 : 0,
   /* Opt out of parallel tests on CI. */
   workers: 1,
+  // Time out
+  timeout: 30*1000,
+  //Expect time out
+  expect: {
+    timeout: 10000
+  },
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: 'html',
+  // reporter: 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
@@ -22,9 +28,6 @@ export default defineConfig({
     trace: 'on-first-retry',
     screenshot: "only-on-failure",
     headless: false,
-    actionTimeout: process.env.ENABLESERVICE ? 100000 : 50000,
-
-    navigationTimeout: process.env.ENABLESERVICE ? 100000 : 50000,
 
   },
 
